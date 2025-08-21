@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+.card{
+display: flex;
+justify-content: center;
+font-family: "Jost", sans-serif;
+margin-top: 50px;
+}
+.card .top .row1 .row2 .row3{
+}
+.card .top .row1{
+    display: flex;
+    justify-content:space-between;
+    margin-top: 50px;
+}
+.card .top .row1 .right{
+font-weight: 600;
+color: #121212;
+font-size: 20px;
+}
+.card .top .row1 .left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+font-weight: 500;
+color: #8E8E8E;
+font-size: 14px;
+}
+.card .top .row2{
+display: flex;
+justify-content:space-between;
+align-items: center;
+}
+.card .top .row2 .left{
+font-weight: 500;
+color:#4A4949;
+font-size: 16px; 
+}
+.card .top .row2 .right{
+color: #AAAAAA;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.card .top .row3{
+color: #B600D1;
+font-weight: 500;
+font-size: 16px; 
+margin-top: 10px;
+cursor: pointer;
+}
+.card .top{
+    position: relative;
+}
+.card .top .square{
+    position: absolute;
+    width: 205px;  
+    height: 43px; 
+    background-color: #2636D9; 
+    border-radius: 25px; 
+    left: 85px;
+    top: -12px;
+}
+.container{
+    display: flex;
+    gap: 12px;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 18px;
+    align-items: center;
+    width: max-content;
+    justify-content: space-between;
+    padding-inline: 15px;
+    margin-top: -8px;
+    margin-left: 5px;
+    }
+    .bottom{
+    border-radius: 50px;
+    border: solid #ffffff; 
+    position: absolute;
+    margin-top: 177px;
+    }
+
+.fa-solidfa-heart{
+    font-size: larger;
+}
+h1{
+   font-family: "Jost", sans-serif;
+   position: absolute;
+   display: flex;
+   justify-content: space-between;
+}
